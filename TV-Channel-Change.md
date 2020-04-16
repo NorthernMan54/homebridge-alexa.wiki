@@ -14,7 +14,7 @@ Steps
 
 4. Update the node **IR Blaster** to point to your IR Blaster device.
 
-5. In the homebridge-alexa config.json, add the channel change device config option.  [Channels](https://github.com/NorthernMan54/homebridge-alexa/tree/inputController#channels)
+5. In the homebridge-alexa config.json, add the channel change device config option.  [Details here](https://github.com/NorthernMan54/homebridge-alexa/tree/inputController#channels)
 
 6. Deploy and good luck
 
