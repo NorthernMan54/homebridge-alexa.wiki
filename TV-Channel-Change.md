@@ -1,4 +1,6 @@
-As part of my goal to Alexa enable my entertainment centre, you can now change the channels on your TV by voice and say such things as **Alexa, change channel to CTV on TV** or **Alexa, change channel to 9 on TV**.  Setup for this will require installing node-red and you will need to have the ability change the channels on your TV.  To change the channels on your TV, you will need an IR Blaster or something similar that you can control thru node-red.  This flow is designed for an [ESP8266-HTTP-IR-Blaster](https://github.com/mdhiggins/ESP8266-HTTP-IR-Blaster) device controlling an LG TV.  The IR Codes are part of the node **Channel to Code** and will need to be updated for a different TV.  If your using a different IR Blaster, you will need to update the logic in **Channel to Code** to create the message for your controller.
+As part of my goal to Alexa enable my entertainment centre, you can now change the channels on your TV by voice and say such things as **Alexa, change channel to CTV on TV** or **Alexa, change channel to 9 on TV**.  Setup for this will require installing node-red and you will need to have the ability change the channels on your TV.  To change the channels on your TV, you will need an IR Blaster or something similar that you can control thru node-red.  
+
+This flow was written for my setup which uses an [ESP8266-HTTP-IR-Blaster](https://github.com/mdhiggins/ESP8266-HTTP-IR-Blaster) device controlling an LG TV.  The IR Codes are part of the node **Channel to Code** and will need to be updated for a different TV.  If your using a different IR Blaster, you will need to update the logic in **Channel to Code** to create the message for your controller.
 
 ![](https://github.com/NorthernMan54/homebridge-alexa/blob/inputController/docs/Channel-Node-Red.png)
 
@@ -12,7 +14,9 @@ Steps
 
 4. Update the node **IR Blaster** to point to your IR Blaster device.
 
-5. Deploy and good luck
+5. In the homebridge-alexa config.json, add the channel change device config option.  [Channels](https://github.com/NorthernMan54/homebridge-alexa/tree/inputController#channels)
+
+6. Deploy and good luck
 
 **Here is my flow**
 
